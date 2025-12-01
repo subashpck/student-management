@@ -1,16 +1,43 @@
-# Student Management System (Spring Boot)
+# 📚 Student Management System (Spring Boot + MySQL)
 
-Features:
-- CRUD operations for students
-- Pagination & search by name
-- Spring Boot 3 + Spring Data JPA
-- H2 in-memory DB (default) or MySQL
+A fully functional **Student Management System** built using **Java Spring Boot**, designed to perform basic CRUD operations such as adding, updating, viewing, and deleting student records.  
+This project follows **proper layered architecture** and is ideal for learning **Spring MVC, JPA, Hibernate, Thymeleaf, and MySQL**.
 
-## Run
+---
 
-```bash
-mvn spring-boot:run
-```
+## 🚀 Features
 
-H2 console: `http://localhost:8080/h2-console`  
-Base API URL: `http://localhost:8080/api/students`
+- ➕ Add New Student  
+- ✏️ Edit/Update Student Details  
+- ❌ Delete Student  
+- 📃 View All Students  
+- ✔ Server-side Validation  
+- 🧩 MVC Architecture  
+- 🗄 MySQL Database Integration  
+- 🧱 Clean and Modular Code Structure  
+
+---
+
+## 🧰 Tech Stack Used
+
+### **Backend**
+- Java 8+  
+- Spring Boot  
+- Spring MVC  
+- Spring Data JPA  
+- Hibernate  
+- Maven  
+
+### **Frontend**
+- Thymeleaf  
+- HTML5  
+- CSS  
+- Bootstrap  
+
+### **Database**
+- MySQL
+
+---
+
+## 📂 Project Structure
+
